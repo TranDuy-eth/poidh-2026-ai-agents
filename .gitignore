@@ -1,0 +1,7 @@
+.vercel/
+node_modules/
+fullpage-desktop-qa.png
+mobile-qa-1619.png
+scripts/submit-claim-1619.mjs
+scripts/qa-screenshots.mjs
+.DS_Store
